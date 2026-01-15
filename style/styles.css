@@ -1,0 +1,79 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: #112c44;
+    height: 100vh;
+}
+
+/* background image */
+.background {
+    position: fixed;
+    inset: 0;
+    background: url("../img/background.png") center / cover no-repeat;
+    z-index: -1;
+}
+
+/* to center all site elements */
+.center-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* blurry flexbox container*/
+.account-card {
+    backdrop-filter: blur(12px);
+    background: rgba(94, 130, 161, 0.85);
+    border-radius: 16px;
+    padding: 32px 40px;
+    width: 700px;
+    box-shadow: 0 0 40px rgba(0,0,0,0.4);
+    color: white;
+}
+
+/* The Sumicat Logo! */
+.logo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: -60px;
+}
+
+.logo img {
+    height: 350px;
+}
+
+.customer-name {
+    text-align: center;
+    letter-spacing: 2px;
+    margin-bottom: 24px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead th {
+    text-align: left;
+    font-size: 0.85rem;
+    opacity: 0.7;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+    padding-bottom: 10px;
+}
+
+tbody td {
+    padding: 12px 0;
+}
+
+.credit {
+    color: #7CFFB2;
+}
+
+.overdrawn {
+    color: #FFA657;
+}
